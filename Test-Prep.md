@@ -39,6 +39,7 @@ Religion
 
 # Github Pages Actions
 1.) Come up with three of your own Beneficial and corresponding Harmful Effects of Computing
+
 Beneficial:
 -Devices can perform more advanced functions to help people in everyday life
 -People can communicate with each other across the world through devices
