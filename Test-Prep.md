@@ -38,3 +38,16 @@ Religion
 * Can be intentional
 
 # Github Pages Actions
+1.) Come up with three of your own Beneficial and corresponding Harmful Effects of Computing
+Beneficial:
+-Devices can perform more advanced functions to help people in everyday life
+-People can communicate with each other across the world through devices
+-Provides instant access to information, for example the internet
+
+Harmful:
+-People can become addicted to technology, such as social media and video games
+-People communicate in person less, since they can just message each other with devices
+-Social media changes the way people view the world, since one can easily be manipulated by false info that spreads on the internet
+
+2.) Talk about dopamine issues above. Real? Parent conspiracy? Anything that is impacting your personal study and success in High School?
+-Dopamine issues are real, and technology can create a very negative impact on people's lives. Many technological activities, such as playing video games, can cause kids to become addicted and spend less time on their homework or studies. Another aspect of technology that has a big impact on many teens' lives is social media. People can become addicted to social media, which can change their opinions on topics as well as distract them from their education.
